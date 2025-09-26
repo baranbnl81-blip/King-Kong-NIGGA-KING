@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Luxe Events | Our Event Gallery</title>
+    <meta name="description" content="Explore our stunning portfolio of weddings, corporate events, luxury parties, and gala dinners. See our work in action.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✨%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Luxe Events</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="height: 60vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
+        <div class="hero-content">
+            <h1>Our Portfolio</h1>
+            <p>Discover the magic we create through our stunning collection of unforgettable events and celebrations.</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="section" style="padding: 2rem 0;">
+        <div class="container">
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="wedding">Weddings</button>
+                <button class="filter-btn" data-filter="corporate">Corporate</button>
+                <button class="filter-btn" data-filter="party">Private Parties</button>
+                <button class="filter-btn" data-filter="gala">Gala Dinners</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="section">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- Wedding Events -->
+                <div class="portfolio-item wedding" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Elegant Garden Wedding">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Elegant Garden Wedding</h3>
+                            <p>Sarah & Michael's Dream Wedding</p>
+                            <span class="portfolio-category">Wedding</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item wedding" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Luxury Ballroom Wedding">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Luxury Ballroom Wedding</h3>
+                            <p>Emma & James's Grand Celebration</p>
+                            <span class="portfolio-category">Wedding</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item wedding" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Beach Wedding Ceremony">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Beach Wedding Ceremony</h3>
+                            <p>Lisa & David's Seaside Romance</p>
+                            <span class="portfolio-category">Wedding</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Corporate Events -->
+                <div class="portfolio-item corporate" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tech Conference 2024">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Tech Conference 2024</h3>
+                            <p>Innovation Summit for TechCorp</p>
+                            <span class="portfolio-category">Corporate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item corporate" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Product Launch Event">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Product Launch Event</h3>
+                            <p>Luxury Brand New Collection</p>
+                            <span class="portfolio-category">Corporate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item corporate" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Annual Awards Ceremony">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Annual Awards Ceremony</h3>
+                            <p>Excellence Recognition Event</p>
+                            <span class="portfolio-category">Corporate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Private Parties -->
+                <div class="portfolio-item party" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="50th Birthday Celebration">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>50th Birthday Celebration</h3>
+                            <p>Milestone Birthday Party</p>
+                            <span class="portfolio-category">Private Party</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item party" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Anniversary Celebration">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>25th Anniversary Celebration</h3>
+                            <p>Silver Anniversary Party</p>
+                            <span class="portfolio-category">Private Party</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item party" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Graduation Party">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Graduation Celebration</h3>
+                            <p>Academic Achievement Party</p>
+                            <span class="portfolio-category">Private Party</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gala Dinners -->
+                <div class="portfolio-item gala" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Charity Gala Dinner">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Charity Gala Dinner</h3>
+                            <p>Annual Fundraising Event</p>
+                            <span class="portfolio-category">Gala Dinner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item gala" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Awards Gala Night">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Awards Gala Night</h3>
+                            <p>Industry Excellence Awards</p>
+                            <span class="portfolio-category">Gala Dinner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item gala" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f29c8e8d4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="VIP Gala Experience">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>VIP Gala Experience</h3>
+                            <p>Exclusive Member Event</p>
+                            <span class="portfolio-category">Gala Dinner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Wedding Items -->
+                <div class="portfolio-item wedding" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Rustic Wedding Reception">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Rustic Wedding Reception</h3>
+                            <p>Country Style Celebration</p>
+                            <span class="portfolio-category">Wedding</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item wedding" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Modern City Wedding">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Modern City Wedding</h3>
+                            <p>Urban Chic Celebration</p>
+                            <span class="portfolio-category">Wedding</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Corporate Items -->
+                <div class="portfolio-item corporate" data-lightbox="true">
+                    <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Team Building Event">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Team Building Retreat</h3>
+                            <p>Corporate Team Development</p>
+                            <span class="portfolio-category">Corporate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="text-center" style="margin-top: 3rem;">
+                <button class="btn btn-secondary" id="loadMore">Load More Events</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Video Section -->
+    <section class="section" style="background: var(--secondary-gradient);">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Behind the Scenes</p>
+                <h2>See Our Events Come to Life</h2>
+                <p>Watch how we transform venues and create magical moments for our clients.</p>
+            </div>
+            
+            <div class="video-gallery">
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wedding Setup Timelapse">
+                        <div class="play-button">▶</div>
+                        <div class="video-info">
+                            <h3>Wedding Setup Timelapse</h3>
+                            <p>Watch a beautiful garden wedding come together</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Corporate Event Highlights">
+                        <div class="play-button">▶</div>
+                        <div class="video-info">
+                            <h3>Corporate Event Highlights</h3>
+                            <p>Behind the scenes of a major product launch</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gala Dinner Preparation">
+                        <div class="play-button">▶</div>
+                        <div class="video-info">
+                            <h3>Gala Dinner Preparation</h3>
+                            <p>The making of an elegant charity gala</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section" style="background: var(--dark-gradient); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 1rem;">Ready to Create Your Own Masterpiece?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem; color: rgba(255, 255, 255, 0.9);">Let's discuss your vision and add your event to our portfolio of extraordinary celebrations.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary">Start Your Event Journey</a>
+                <a href="services.html" class="btn btn-secondary">Explore Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Button -->
+    <button class="floating-btn" onclick="window.location.href='contact.html'">
+        Plan Your Event
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxe Events</h3>
+                    <p>Creating unforgettable experiences with unparalleled elegance and attention to detail. Your vision, our expertise.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">📌</a>
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">🎵</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <p><a href="services.html">Wedding Planning</a></p>
+                    <p><a href="services.html">Corporate Events</a></p>
+                    <p><a href="services.html">Luxury Parties</a></p>
+                    <p><a href="services.html">Gala Dinners</a></p>
+                    <p><a href="services.html">Venue Design</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <p><a href="about.html">About Us</a></p>
+                    <p><a href="portfolio.html">Portfolio</a></p>
+                    <p><a href="testimonials.html">Testimonials</a></p>
+                    <p><a href="blog.html">Blog</a></p>
+                    <p><a href="contact.html">Contact</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Stay updated with our latest events and planning tips.</p>
+                    <form class="newsletter-form" style="margin-top: 1rem;">
+                        <input type="email" placeholder="Your email address" style="width: 100%; padding: 0.8rem; border: none; border-radius: 8px; margin-bottom: 0.5rem;">
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxe Events. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    
+    <!-- Additional CSS for Portfolio Page -->
+    <style>
+        .portfolio-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .filter-btn {
+            padding: 0.8rem 1.5rem;
+            border: 2px solid var(--gold-accent);
+            background: transparent;
+            color: var(--gold-accent);
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--gold-accent);
+            color: white;
+        }
+        
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .portfolio-item {
+            position: relative;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition);
+            aspect-ratio: 4/3;
+        }
+        
+        .portfolio-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-heavy);
+        }
+        
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%);
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+        
+        .portfolio-info h3 {
+            color: white;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .portfolio-info p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 0.5rem;
+        }
+        
+        .portfolio-category {
+            display: inline-block;
+            background: var(--primary-gradient);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        /* Video Gallery Styles */
+        .video-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .video-item {
+            position: relative;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .video-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-heavy);
+        }
+        
+        .video-thumbnail {
+            position: relative;
+            aspect-ratio: 16/9;
+        }
+        
+        .video-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(212, 165, 116, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+        
+        .video-item:hover .play-button {
+            background: var(--gold-accent);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        
+        .video-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            padding: 1.5rem;
+            color: white;
+        }
+        
+        .video-info h3 {
+            color: white;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .video-info p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+        }
+        
+        /* Masonry effect for larger screens */
+        @media (min-width: 768px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            }
+            
+            .portfolio-item:nth-child(3n) {
+                grid-row: span 1;
+            }
+            
+            .portfolio-item:nth-child(5n) {
+                grid-column: span 2;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .portfolio-filters {
+                gap: 0.5rem;
+            }
+            
+            .filter-btn {
+                padding: 0.6rem 1rem;
+                font-size: 0.9rem;
+            }
+            
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                gap: 1rem;
+            }
+        }
+    </style>
+</body>
+</html>
